@@ -466,6 +466,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1317425413}
   - component: {fileID: 1317425412}
+  - component: {fileID: 1317425415}
+  - component: {fileID: 1317425414}
   m_Layer: 0
   m_Name: Gizmo
   m_TagString: Untagged
@@ -501,6 +503,46 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1317425414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317425411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc9cf71ac111f8a42a61ed2926f73cd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CircleZoneGizmo
+  radius: 36
+  color: {r: 0, g: 1, b: 1, a: 1}
+  segments: 24
+  followTerrain: 1
+  heightOffset: 0
+  label: Border
+  areaPerPlayer: 4
+  isLabelActive: 0
+--- !u!114 &1317425415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317425411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc9cf71ac111f8a42a61ed2926f73cd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CircleZoneGizmo
+  radius: 26
+  color: {r: 0.7339374, g: 1, b: 0, a: 1}
+  segments: 128
+  followTerrain: 1
+  heightOffset: 0
+  label: Square
+  areaPerPlayer: 4
+  isLabelActive: 1
 --- !u!1 &1623121518
 GameObject:
   m_ObjectHideFlags: 0
