@@ -45,6 +45,8 @@ public static class ThornwatchMarkers
             var go = new GameObject(name);
             go.transform.SetParent(root.transform);
             go.transform.position = new Vector3(rotatedX, y, rotatedZ);
+            
+            go.transform.rotation = Quaternion.Euler(0f, -90f, 0f);
 
             Texture2D icon = EditorGUIUtility.IconContent("sv_label_4").image as Texture2D;
             if (icon != null) EditorGUIUtility.SetIconForObject(go, icon);
