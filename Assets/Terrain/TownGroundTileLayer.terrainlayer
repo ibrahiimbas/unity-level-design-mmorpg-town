@@ -7,15 +7,15 @@ TerrainLayer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: TownGroundTileLayer
-  m_DiffuseTexture: {fileID: 2800000, guid: 36c0e208130fd1b47a09a7d2a4b0276c, type: 3}
-  m_NormalMapTexture: {fileID: 2800000, guid: 26c928c279d15544cbc462758dec3e65, type: 3}
+  m_DiffuseTexture: {fileID: 2800000, guid: 264e64dcd3287564983386e45fd315f2, type: 3}
+  m_NormalMapTexture: {fileID: 2800000, guid: a5b27f5cac4287546a262ac905e4963c, type: 3}
   m_MaskMapTexture: {fileID: 0}
   m_TileSize: {x: 8, y: 8}
   m_TileOffset: {x: 0, y: 0}
   m_Specular: {r: 0, g: 0, b: 0, a: 0}
   m_Metallic: 0
   m_Smoothness: 0.2
-  m_NormalScale: 1
+  m_NormalScale: 1.5
   m_DiffuseRemapMin: {x: 0, y: 0, z: 0, w: 0}
   m_DiffuseRemapMax: {x: 1, y: 1, z: 1, w: 1}
   m_MaskMapRemapMin: {x: 0, y: 0, z: 0, w: 0}
