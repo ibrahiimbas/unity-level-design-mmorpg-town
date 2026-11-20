@@ -3,7 +3,12 @@ guid: 2cbdad05707684e44a8609c4841dfe69
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaves_NormalTree
+    second: {fileID: 2100000, guid: c4d933c7d7b9f854f8104eb873f5ab6d, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
