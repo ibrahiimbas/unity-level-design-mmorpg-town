@@ -475,6 +475,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7c1518a3b9c984a47b1952fcbfcb21aa, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5976497259811329012}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7c1518a3b9c984a47b1952fcbfcb21aa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2654095025287326505}
   m_SourcePrefab: {fileID: 100100000, guid: 7c1518a3b9c984a47b1952fcbfcb21aa, type: 3}
 --- !u!1 &2375371997202152928 stripped
 GameObject:
@@ -590,6 +593,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
   originalRenderers:
   - {fileID: 4321195386477435957}
+--- !u!136 &2654095025287326505
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2375371997202152928}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.25
+  m_Height: 7.3169174
+  m_Direction: 1
+  m_Center: {x: -0.023529887, y: 3.09, z: -0.05}
 --- !u!4 &3151627569696384858 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7c1518a3b9c984a47b1952fcbfcb21aa, type: 3}

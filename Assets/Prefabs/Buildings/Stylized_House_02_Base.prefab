@@ -138,6 +138,9 @@ GameObject:
   - component: {fileID: 8553485472525831526}
   - component: {fileID: 3611254194105989821}
   - component: {fileID: 6155188917258003304}
+  - component: {fileID: 4132248101262065579}
+  - component: {fileID: 8418138861376802899}
+  - component: {fileID: 751241197845494690}
   m_Layer: 0
   m_Name: Stylized_House_02_Base
   m_TagString: Untagged
@@ -160,6 +163,7 @@ Transform:
   m_Children:
   - {fileID: 2190076913769432666}
   - {fileID: 5421609266026125323}
+  - {fileID: 8425548219200492825}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8553485472525831526
@@ -254,6 +258,69 @@ MonoBehaviour:
   m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
   originalRenderers:
   - {fileID: 8568082181132245449}
+--- !u!65 &4132248101262065579
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079108559910630542}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.202338, y: 14.254585, z: 4.78261}
+  m_Center: {x: -0.9281235, y: 12.282314, z: 0.68191385}
+--- !u!65 &8418138861376802899
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079108559910630542}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.1421494, y: 14.254585, z: 5.078013}
+  m_Center: {x: -1.0102198, y: 12.282314, z: -3.246598}
+--- !u!65 &751241197845494690
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079108559910630542}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.341237, y: 7.7039704, z: 2.8685322}
+  m_Center: {x: -4.9480224, y: 8.608682, z: -3.6098838}
 --- !u!1 &1139588484875067072
 GameObject:
   m_ObjectHideFlags: 0
@@ -442,6 +509,59 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &3734902211623815257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8425548219200492825}
+  - component: {fileID: 1755963595664578180}
+  m_Layer: 0
+  m_Name: StairCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8425548219200492825
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3734902211623815257}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.48625326, w: 0.873818}
+  m_LocalPosition: {x: -6.134, y: 5.393, z: -3.625}
+  m_LocalScale: {x: 1, y: 3.79, z: 1.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8687764538071035433}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -58.189}
+--- !u!65 &1755963595664578180
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3734902211623815257}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &3949664590230639921
 GameObject:
   m_ObjectHideFlags: 0
