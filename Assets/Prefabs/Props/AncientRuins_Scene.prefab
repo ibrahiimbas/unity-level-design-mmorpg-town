@@ -92,10 +92,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: AncientRuins_Scene
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 25ebd675c8f5042418cb19f01d915ecc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1192875758200346096, guid: 25ebd675c8f5042418cb19f01d915ecc, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0b54366c47f7a00478ee7aa045712912, type: 2}
+    - target: {fileID: 5317942362133182206, guid: 25ebd675c8f5042418cb19f01d915ecc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6307608412444019558, guid: 25ebd675c8f5042418cb19f01d915ecc, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

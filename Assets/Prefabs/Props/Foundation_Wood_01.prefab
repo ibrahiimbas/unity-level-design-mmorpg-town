@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Foundation_Wood_01
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 863f5bed2b760cb4e9dddb32993580fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
