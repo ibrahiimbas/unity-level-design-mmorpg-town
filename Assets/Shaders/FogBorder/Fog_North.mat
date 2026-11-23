@@ -66,8 +66,8 @@ Material:
     - _PixelSize: 0
     - _SideFade: 24
     - _Softness: 0.44
-    - _SunScatter: 0
-    - _SunScatterPower: 7.4
+    - _SunScatter: 0.29
+    - _SunScatterPower: 10.3
     - _TimeScale: 3
     - _TopBreakup: 0
     - _TopFade: 32
@@ -83,7 +83,7 @@ Material:
     - _L2Speed: {r: 0.15, g: 0, b: 0, a: 0}
     - _L3Speed: {r: 0.08, g: 0, b: 0, a: 0}
     - _PlaneSize: {r: 500, g: 50, b: 0, a: 0}
-    - _ScatterColor: {r: 1.7411011, g: 0.74684894, b: 0.057489224, a: 1}
+    - _ScatterColor: {r: 1.7399457, g: 1.7411011, b: 0.06381001, a: 1}
     - _Seed: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
