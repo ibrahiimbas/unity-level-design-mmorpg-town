@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Fog_North
+  m_Shader: {fileID: 4800000, guid: e932d9ed283c9a440a1e2b453dad9d87, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _NoiseTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaSteps: 0
+    - _BaseFog: 1
+    - _BottomFade: 33.4
+    - _ColorSteps: 0
+    - _Contrast: 1.57
+    - _Coverage: 0.799
+    - _Cull: 2
+    - _Density: 3
+    - _DepthFadeDistance: 5
+    - _Detail: 1
+    - _DitherScale: 2
+    - _DitherStrength: 0
+    - _FarFadeEnd: 400
+    - _FarFadeStart: 300
+    - _FlipV: 0
+    - _GrazingFade: 0.25
+    - _GroundBias: 0.888
+    - _HeightPower: 3.88
+    - _L1Depth: 8
+    - _L1Size: 3.2
+    - _L1Strength: 0.175
+    - _L2Depth: 10
+    - _L2Size: 4.9
+    - _L2Strength: 0.209
+    - _L3Depth: 15
+    - _L3Size: 6.7
+    - _L3Strength: 0.284
+    - _LayerColorSpread: 1
+    - _LightInfluence: 1
+    - _MaxOpacity: 0.5
+    - _MaxParallax: 1.02
+    - _NearFadeEnd: 5
+    - _NearFadeStart: 1.5
+    - _ParallaxStrength: 1
+    - _PixelSize: 0
+    - _SideFade: 24
+    - _Softness: 0.44
+    - _SunScatter: 0
+    - _SunScatterPower: 7.4
+    - _TimeScale: 3
+    - _TopBreakup: 0
+    - _TopFade: 32
+    - _UseNoiseTex: 0
+    - _Warp: 1.21
+    - _Wobble: 0.25
+    - _WobbleSpeed: 0.4
+    - _ZTest: 4
+    m_Colors:
+    - _ColorHigh: {r: 0.73333335, g: 0.8196078, b: 0.81960785, a: 1}
+    - _ColorLow: {r: 0.10733992, g: 0.41509432, b: 0.09594162, a: 1}
+    - _L1Speed: {r: 0.25, g: 0.02, b: 0, a: 0}
+    - _L2Speed: {r: 0.15, g: 0, b: 0, a: 0}
+    - _L3Speed: {r: 0.08, g: 0, b: 0, a: 0}
+    - _PlaneSize: {r: 500, g: 50, b: 0, a: 0}
+    - _ScatterColor: {r: 1.7411011, g: 0.74684894, b: 0.057489224, a: 1}
+    - _Seed: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
