@@ -455,6 +455,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 395b6d183feaf48418ff27785bf17779, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c63f2ae8680b9184995f96669a504cb9, type: 2}
     - target: {fileID: 919132149155446097, guid: 395b6d183feaf48418ff27785bf17779, type: 3}
       propertyPath: m_Name
       value: CommonTree_4
