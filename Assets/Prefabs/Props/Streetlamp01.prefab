@@ -81,7 +81,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1526211027012449167
 Transform:
   m_ObjectHideFlags: 0
@@ -104,7 +104,7 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5005342673463142974}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 0.990566, g: 0.7006722, b: 0.3037113, a: 1}
@@ -639,6 +639,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4f27f489321171b4e8c0688db28c01eb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2569684084671260879}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4f27f489321171b4e8c0688db28c01eb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2741271582777518178}
   m_SourcePrefab: {fileID: 100100000, guid: 4f27f489321171b4e8c0688db28c01eb, type: 3}
 --- !u!23 &2677851449002971703 stripped
 MeshRenderer:
@@ -785,3 +788,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
   originalRenderers:
   - {fileID: 2677851449002971703}
+--- !u!114 &2741271582777518178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4479216601118929890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3313a8516c0760b49aa3acc798f400f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayNightLight
+  collectChildLights: 1
+  assignedLights:
+  - {fileID: 3764679624325420687}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7eb928c9f35981142a617b2308963f65, type: 3}
+  m_Name: DayPreset
+  m_EditorClassIdentifier: Assembly-CSharp::DayNightPreset
+  skybox: {fileID: 2100000, guid: 8696d9ea13766374db28f93d874bdcbe, type: 2}
+  directionalColor: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  directionalIntensity: 2
+  ambientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  fogColor: {r: 0.57254905, g: 0.8980392, b: 0.78039217, a: 1}
+  directionalEuler: {x: 50, y: -30, z: 0}
