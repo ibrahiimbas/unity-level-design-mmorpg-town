@@ -472,22 +472,11 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6387859721673160932}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2451352640972134114}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3876975270432459482}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2448661878871329904}
   m_SourcePrefab: {fileID: 100100000, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
---- !u!23 &326630528506483487 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
-  m_PrefabInstance: {fileID: 1389915866775146395}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1496110284902934640 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
@@ -498,74 +487,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e5de233ac6b4073409b9d62388af5ced, type: 3}
   m_PrefabInstance: {fileID: 1389915866775146395}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6387859721673160932
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2272225217969582794}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b6501244c613244685e05adcefbedff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODGeneratorHelper
-  fadeMode: 0
-  animateCrossFading: 0
-  autoCollectRenderers: 1
-  simplificationOptions:
-    PreserveBorderEdges: 1
-    PreserveUVSeamEdges: 1
-    PreserveUVFoldoverEdges: 0
-    PreserveSurfaceCurvature: 0
-    EnableSmartLink: 1
-    VertexLinkDistance: 5e-324
-    MaxIterationCount: 100
-    Agressiveness: 5
-    ManualUVComponentCount: 0
-    UVComponentCount: 2
-  saveAssetsPath: 
-  levels:
-  - screenRelativeTransitionHeight: 0.5
-    fadeTransitionWidth: 0
-    quality: 1
-    combineMeshes: 0
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 1
-  - screenRelativeTransitionHeight: 0.17
-    fadeTransitionWidth: 0
-    quality: 0.45
-    combineMeshes: 1
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 3
-  - screenRelativeTransitionHeight: 0.02
-    fadeTransitionWidth: 0
-    quality: 0.1
-    combineMeshes: 1
-    combineSubMeshes: 1
-    renderers: []
-    skinQuality: 2
-    shadowCastingMode: 0
-    receiveShadows: 0
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 0
-    lightProbeUsage: 0
-    reflectionProbeUsage: 0
-  isGenerated: 1
 --- !u!136 &2451352640972134114
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -616,17 +537,3 @@ LODGroup:
     renderers:
     - renderer: {fileID: 7805812712253379718}
   m_Enabled: 1
---- !u!114 &2448661878871329904
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2272225217969582794}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e0eb9661dcb8ea4f8acb45586df32e4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
-  originalRenderers:
-  - {fileID: 326630528506483487}

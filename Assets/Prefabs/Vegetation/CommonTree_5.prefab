@@ -483,13 +483,7 @@ PrefabInstance:
       addedObject: {fileID: 3650621564514800381}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5e503cc694557164e826da32a052dd8d, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4534541750090726636}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5e503cc694557164e826da32a052dd8d, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1887610375169600846}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5e503cc694557164e826da32a052dd8d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1217012851212771964}
   m_SourcePrefab: {fileID: 100100000, guid: 5e503cc694557164e826da32a052dd8d, type: 3}
 --- !u!4 &2644075724202443444 stripped
 Transform:
@@ -524,74 +518,6 @@ CapsuleCollider:
   m_Height: 4
   m_Direction: 1
   m_Center: {x: 0, y: 1.29, z: 0}
---- !u!114 &4534541750090726636
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3457203688997804046}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b6501244c613244685e05adcefbedff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODGeneratorHelper
-  fadeMode: 0
-  animateCrossFading: 0
-  autoCollectRenderers: 1
-  simplificationOptions:
-    PreserveBorderEdges: 1
-    PreserveUVSeamEdges: 1
-    PreserveUVFoldoverEdges: 0
-    PreserveSurfaceCurvature: 0
-    EnableSmartLink: 1
-    VertexLinkDistance: 5e-324
-    MaxIterationCount: 100
-    Agressiveness: 5
-    ManualUVComponentCount: 0
-    UVComponentCount: 2
-  saveAssetsPath: 
-  levels:
-  - screenRelativeTransitionHeight: 0.5
-    fadeTransitionWidth: 0
-    quality: 1
-    combineMeshes: 0
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 1
-  - screenRelativeTransitionHeight: 0.17
-    fadeTransitionWidth: 0
-    quality: 0.5
-    combineMeshes: 1
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 3
-  - screenRelativeTransitionHeight: 0.02
-    fadeTransitionWidth: 0
-    quality: 0.2
-    combineMeshes: 1
-    combineSubMeshes: 1
-    renderers: []
-    skinQuality: 2
-    shadowCastingMode: 0
-    receiveShadows: 0
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 0
-    lightProbeUsage: 0
-    reflectionProbeUsage: 0
-  isGenerated: 1
 --- !u!205 &1887610375169600846
 LODGroup:
   m_ObjectHideFlags: 0
@@ -619,22 +545,3 @@ LODGroup:
     renderers:
     - renderer: {fileID: 1492302468458112173}
   m_Enabled: 1
---- !u!114 &1217012851212771964
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3457203688997804046}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e0eb9661dcb8ea4f8acb45586df32e4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
-  originalRenderers:
-  - {fileID: 3817513168004839899}
---- !u!23 &3817513168004839899 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 5e503cc694557164e826da32a052dd8d, type: 3}
-  m_PrefabInstance: {fileID: 2538655395550815583}
-  m_PrefabAsset: {fileID: 0}

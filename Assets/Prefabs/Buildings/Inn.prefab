@@ -1008,13 +1008,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8049147501342199030}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2413976095756545253}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7974482710194512601}
     - targetCorrespondingSourceObject: {fileID: 6167932774282614568, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3919295236185844869}
@@ -1024,74 +1018,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
   m_PrefabInstance: {fileID: 774780026415106491}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &8049147501342199030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 432903591503033578}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b6501244c613244685e05adcefbedff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODGeneratorHelper
-  fadeMode: 0
-  animateCrossFading: 0
-  autoCollectRenderers: 1
-  simplificationOptions:
-    PreserveBorderEdges: 0
-    PreserveUVSeamEdges: 0
-    PreserveUVFoldoverEdges: 0
-    PreserveSurfaceCurvature: 0
-    EnableSmartLink: 1
-    VertexLinkDistance: 5e-324
-    MaxIterationCount: 100
-    Agressiveness: 7
-    ManualUVComponentCount: 0
-    UVComponentCount: 2
-  saveAssetsPath: 
-  levels:
-  - screenRelativeTransitionHeight: 0.5
-    fadeTransitionWidth: 0
-    quality: 1
-    combineMeshes: 0
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 1
-  - screenRelativeTransitionHeight: 0.17
-    fadeTransitionWidth: 0
-    quality: 0.65
-    combineMeshes: 1
-    combineSubMeshes: 0
-    renderers: []
-    skinQuality: 0
-    shadowCastingMode: 1
-    receiveShadows: 1
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 1
-    lightProbeUsage: 1
-    reflectionProbeUsage: 3
-  - screenRelativeTransitionHeight: 0.02
-    fadeTransitionWidth: 0
-    quality: 0.4225
-    combineMeshes: 1
-    combineSubMeshes: 1
-    renderers: []
-    skinQuality: 2
-    shadowCastingMode: 0
-    receiveShadows: 0
-    motionVectorGenerationMode: 1
-    skinnedMotionVectors: 0
-    lightProbeUsage: 0
-    reflectionProbeUsage: 0
-  isGenerated: 1
 --- !u!205 &2413976095756545253
 LODGroup:
   m_ObjectHideFlags: 0
@@ -1123,37 +1049,9 @@ LODGroup:
     renderers:
     - renderer: {fileID: 8377812870714800136}
   m_Enabled: 1
---- !u!114 &7974482710194512601
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 432903591503033578}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e0eb9661dcb8ea4f8acb45586df32e4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Whinarn.UnityMeshSimplifier.Runtime::UnityMeshSimplifier.LODBackupComponent
-  originalRenderers:
-  - {fileID: 522405052982370824}
-  - {fileID: 1943525521672592121}
-  - {fileID: 3998787869777164346}
-  - {fileID: 3580850799790628939}
-  - {fileID: 6616403211534567388}
---- !u!23 &522405052982370824 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -8214733994887451725, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
-  m_PrefabInstance: {fileID: 774780026415106491}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &957625326990995024 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
-  m_PrefabInstance: {fileID: 774780026415106491}
-  m_PrefabAsset: {fileID: 0}
---- !u!23 &1943525521672592121 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -8054590634981780670, guid: 3bb9d46a4bbc2ee47be64d29554635ea, type: 3}
   m_PrefabInstance: {fileID: 774780026415106491}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &6870369298419850899 stripped
@@ -1249,11 +1147,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
   m_PrefabInstance: {fileID: 1483970578425049724}
   m_PrefabAsset: {fileID: 0}
---- !u!23 &3580850799790628939 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 2677851449002971703, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
-  m_PrefabInstance: {fileID: 1483970578425049724}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &9150061128700909035
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1318,10 +1211,5 @@ PrefabInstance:
 --- !u!4 &5447389032950168755 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
-  m_PrefabInstance: {fileID: 9150061128700909035}
-  m_PrefabAsset: {fileID: 0}
---- !u!23 &6616403211534567388 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 2677851449002971703, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
   m_PrefabInstance: {fileID: 9150061128700909035}
   m_PrefabAsset: {fileID: 0}
