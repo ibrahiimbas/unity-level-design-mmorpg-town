@@ -4883,6 +4883,7 @@ GameObject:
   m_Component:
   - component: {fileID: 233444657}
   - component: {fileID: 233444656}
+  - component: {fileID: 233444658}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -4913,12 +4914,28 @@ Transform:
   m_GameObject: {fileID: 233444655}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -66.44975, y: 7.30341, z: 3.3497}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &233444658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233444655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 458e73623c3e02a4eb021eaf2e2c98fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdsEyeCamPivot
+  player: {fileID: 1877584334}
+  startDirection: 270
+  rotateSpeed: 90
+  smoothTime: 0
 --- !u!1 &252841575
 GameObject:
   m_ObjectHideFlags: 0
@@ -23303,7 +23320,7 @@ PrefabInstance:
     - target: {fileID: 902163645516000884, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
-      objectReference: {fileID: 1877584334}
+      objectReference: {fileID: 233444657}
     - target: {fileID: 2070925441746177671, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: m_Name
       value: PlayerBirdEyeCam
@@ -23424,12 +23441,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineFollow
   TrackerSettings:
-    BindingMode: 4
+    BindingMode: 1
     PositionDamping: {x: 1, y: 1, z: 1}
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 25, y: 40, z: 0}
+  FollowOffset: {x: 0, y: 40, z: -25}
 --- !u!4 &1229619007 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1435667396789243707, guid: b5a9fccc1ee07c5428e9841b6c8d219b, type: 3}
