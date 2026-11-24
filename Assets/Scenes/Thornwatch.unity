@@ -10393,6 +10393,72 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1602798367267232181, guid: ec8a3052b31390445afb1d9f41c8fe4d, type: 3}
   m_PrefabInstance: {fileID: 490958012}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &492625478
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1155910537}
+    m_Modifications:
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.930195
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 48.68971
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.064151
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.064151
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.70419085
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.70419085
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 169.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 4479216601118929890, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_Name
+      value: Streetlamp01 (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4479216601118929890, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+--- !u!4 &492625479 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+  m_PrefabInstance: {fileID: 492625478}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &492687868
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21754,6 +21820,7 @@ Transform:
   - {fileID: 5572582487062051580}
   - {fileID: 87208216}
   - {fileID: 591858111}
+  - {fileID: 1437450201}
   - {fileID: 1858735903}
   - {fileID: 55986327}
   - {fileID: 1672762438}
@@ -21767,6 +21834,7 @@ Transform:
   - {fileID: 656235443}
   - {fileID: 370371594}
   - {fileID: 1524498001}
+  - {fileID: 492625479}
   - {fileID: 1519745774}
   - {fileID: 349828107}
   - {fileID: 1349628730}
@@ -28028,6 +28096,72 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4968749868744565290, guid: 3eb724016dba8cb46b5e20c4b8b369a9, type: 3}
   m_PrefabInstance: {fileID: 1434922489}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1437450200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1155910537}
+    m_Modifications:
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.922474
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.058
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 62.703
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7034366
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.70343596
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.07195464
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.07195445
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 11.681
+      objectReference: {fileID: 0}
+    - target: {fileID: 4479216601118929890, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_Name
+      value: Streetlamp01 (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4479216601118929890, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+--- !u!4 &1437450201 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3846794712174930264, guid: a7e1cd54f970ac348b501ac69d393664, type: 3}
+  m_PrefabInstance: {fileID: 1437450200}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1445863342
 PrefabInstance:
