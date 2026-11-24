@@ -40,7 +40,7 @@ Material:
     - _DepthFadeDistance: 5
     - _Detail: 1
     - _DitherScale: 1
-    - _DitherStrength: 0
+    - _DitherStrength: 0.097
     - _FarFadeEnd: 400
     - _FarFadeStart: 300
     - _FlipV: 0
@@ -68,7 +68,7 @@ Material:
     - _Softness: 0.44
     - _SunScatter: 0
     - _SunScatterPower: 5.4
-    - _TimeScale: 0.25
+    - _TimeScale: 1
     - _TopBreakup: 0
     - _TopFade: 45
     - _UseNoiseTex: 0
@@ -79,9 +79,9 @@ Material:
     m_Colors:
     - _ColorHigh: {r: 1, g: 0.56529295, b: 0.514151, a: 1}
     - _ColorLow: {r: 0.6037736, g: 0.0037973186, b: 0, a: 1}
-    - _L1Speed: {r: 0.25, g: 0.02, b: 0, a: 0}
-    - _L2Speed: {r: 0.15, g: 0, b: 0, a: 0}
-    - _L3Speed: {r: 0.08, g: 0, b: 0, a: 0}
+    - _L1Speed: {r: 5, g: 0.02, b: 0, a: 0}
+    - _L2Speed: {r: 2.5, g: 0, b: 0, a: 0}
+    - _L3Speed: {r: 1, g: 0, b: 0, a: 0}
     - _PlaneSize: {r: 500, g: 50, b: 0, a: 0}
     - _ScatterColor: {r: 3.4415903, g: 0, b: 0.13475385, a: 1}
     - _Seed: {r: 0, g: 0, b: 0, a: 0}

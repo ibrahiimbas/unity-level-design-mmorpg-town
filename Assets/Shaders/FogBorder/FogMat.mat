@@ -31,7 +31,7 @@ Material:
     m_Floats:
     - _AlphaSteps: 0
     - _BaseFog: 1
-    - _BottomFade: 23
+    - _BottomFade: 20
     - _ColorSteps: 0
     - _Contrast: 1.57
     - _Coverage: 0.799
@@ -39,14 +39,14 @@ Material:
     - _Density: 3
     - _DepthFadeDistance: 5
     - _Detail: 1
-    - _DitherScale: 2
-    - _DitherStrength: 0
+    - _DitherScale: 1
+    - _DitherStrength: 0.097
     - _FarFadeEnd: 400
     - _FarFadeStart: 300
     - _FlipV: 0
-    - _GrazingFade: 0.25
-    - _GroundBias: 0.888
-    - _HeightPower: 1.5
+    - _GrazingFade: 0.418
+    - _GroundBias: 0.75
+    - _HeightPower: 4.91
     - _L1Depth: 8
     - _L1Size: 3.2
     - _L1Strength: 0.175
@@ -60,28 +60,28 @@ Material:
     - _LightInfluence: 1
     - _MaxOpacity: 1
     - _MaxParallax: 1.02
-    - _NearFadeEnd: 5
-    - _NearFadeStart: 1.5
+    - _NearFadeEnd: 6.4
+    - _NearFadeStart: 0.2
     - _ParallaxStrength: 1
     - _PixelSize: 0
-    - _SideFade: 0
+    - _SideFade: 115
     - _Softness: 0.44
     - _SunScatter: 0
     - _SunScatterPower: 7.4
-    - _TimeScale: 3
-    - _TopBreakup: 0
-    - _TopFade: 32
+    - _TimeScale: 1
+    - _TopBreakup: 4.7
+    - _TopFade: 31
     - _UseNoiseTex: 0
     - _Warp: 1.21
-    - _Wobble: 0.25
+    - _Wobble: 0.3
     - _WobbleSpeed: 0.4
     - _ZTest: 4
     m_Colors:
-    - _ColorHigh: {r: 0.7543737, g: 0.8207547, b: 0.73171055, a: 1}
-    - _ColorLow: {r: 0.10733992, g: 0.41509432, b: 0.09594162, a: 1}
-    - _L1Speed: {r: 0.25, g: 0.02, b: 0, a: 0}
-    - _L2Speed: {r: 0.15, g: 0, b: 0, a: 0}
-    - _L3Speed: {r: 0.08, g: 0, b: 0, a: 0}
+    - _ColorHigh: {r: 0.36494306, g: 0.5566038, b: 0.5110211, a: 1}
+    - _ColorLow: {r: 0.09411765, g: 0.41568628, b: 0.30858722, a: 1}
+    - _L1Speed: {r: 2.75, g: 0.02, b: 0, a: 0}
+    - _L2Speed: {r: 2.25, g: 0, b: 0, a: 0}
+    - _L3Speed: {r: 2, g: 0, b: 0, a: 0}
     - _PlaneSize: {r: 500, g: 50, b: 0, a: 0}
     - _ScatterColor: {r: 1.7411011, g: 0.74684894, b: 0.057489224, a: 1}
     - _Seed: {r: 0, g: 0, b: 0, a: 0}

@@ -30,23 +30,23 @@ Material:
     m_Ints: []
     m_Floats:
     - _AlphaSteps: 0
-    - _BaseFog: 1
-    - _BottomFade: 33.4
+    - _BaseFog: 0.224
+    - _BottomFade: 25.8
     - _ColorSteps: 0
-    - _Contrast: 1.57
+    - _Contrast: 1.54
     - _Coverage: 0.799
     - _Cull: 2
     - _Density: 3
     - _DepthFadeDistance: 5
     - _Detail: 1
-    - _DitherScale: 2
-    - _DitherStrength: 0
+    - _DitherScale: 1
+    - _DitherStrength: 0.097
     - _FarFadeEnd: 400
     - _FarFadeStart: 300
     - _FlipV: 0
-    - _GrazingFade: 0.25
+    - _GrazingFade: 0.5
     - _GroundBias: 0.888
-    - _HeightPower: 3.88
+    - _HeightPower: 0.72
     - _L1Depth: 8
     - _L1Size: 3.2
     - _L1Strength: 0.175
@@ -56,32 +56,32 @@ Material:
     - _L3Depth: 15
     - _L3Size: 6.7
     - _L3Strength: 0.284
-    - _LayerColorSpread: 1
+    - _LayerColorSpread: 0.35
     - _LightInfluence: 1
-    - _MaxOpacity: 0.5
+    - _MaxOpacity: 1
     - _MaxParallax: 1.02
-    - _NearFadeEnd: 5
-    - _NearFadeStart: 1.5
+    - _NearFadeEnd: 24.7
+    - _NearFadeStart: 0.9
     - _ParallaxStrength: 1
     - _PixelSize: 0
-    - _SideFade: 24
+    - _SideFade: 146
     - _Softness: 0.44
     - _SunScatter: 0.29
     - _SunScatterPower: 10.3
-    - _TimeScale: 3
+    - _TimeScale: 1
     - _TopBreakup: 0
-    - _TopFade: 32
+    - _TopFade: 70
     - _UseNoiseTex: 0
     - _Warp: 1.21
-    - _Wobble: 0.25
+    - _Wobble: 1.18
     - _WobbleSpeed: 0.4
     - _ZTest: 4
     m_Colors:
     - _ColorHigh: {r: 0.73333335, g: 0.8196078, b: 0.81960785, a: 1}
     - _ColorLow: {r: 0.10733992, g: 0.41509432, b: 0.09594162, a: 1}
-    - _L1Speed: {r: 0.25, g: 0.02, b: 0, a: 0}
-    - _L2Speed: {r: 0.15, g: 0, b: 0, a: 0}
-    - _L3Speed: {r: 0.08, g: 0, b: 0, a: 0}
+    - _L1Speed: {r: 3.5, g: 0.02, b: 0, a: 0}
+    - _L2Speed: {r: 2, g: 0, b: 0, a: 0}
+    - _L3Speed: {r: 1, g: 0, b: 0, a: 0}
     - _PlaneSize: {r: 500, g: 50, b: 0, a: 0}
     - _ScatterColor: {r: 1.7399457, g: 1.7411011, b: 0.06381001, a: 1}
     - _Seed: {r: 0, g: 0, b: 0, a: 0}
