@@ -12,8 +12,6 @@ public class CircleZoneGizmo : MonoBehaviour
     public bool followTerrain = true;
     public float heightOffset = 0.3f;
     public string label = "Square";
-    public float areaPerPlayer = 4f;
-    public bool isLabelActive = true;
 
 #if UNITY_EDITOR
     void OnDrawGizmos()
@@ -34,11 +32,6 @@ public class CircleZoneGizmo : MonoBehaviour
         Handles.color = color;
         Handles.DrawAAPolyLine(3f, pts);
 
-        float area = Mathf.PI * radius * radius;
-        if (isLabelActive)
-        {
-            Handles.Label(c + Vector3.up * (heightOffset + 2f), $"{label}  r={radius:0.#} m  ~{area:0} m²  ~{area / areaPerPlayer:0} player");
-        }
         Handles.zTest = CompareFunction.LessEqual;
     }
 #endif
