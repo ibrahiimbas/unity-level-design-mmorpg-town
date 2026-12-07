@@ -82,25 +82,37 @@ The playable town occupies approximately 200 × 200 units within a 512 × 512 te
 
 ## Visual Showcase
 
-### Town Overview
+<details>
+<summary><b>🖼️ Click to expand full screenshot gallery (12 Images)</b></summary>
+<br>
 
-![Town Overview](Screenshots/town_overview.png)
+### Screenshots
 
-### Central Square & Landmark
+| **Central Square & Statue** | **Teleport Spawn Sightline** |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/0c0997d2-02a9-4672-a6df-b948dcadd039"  width="400"> | <img  src="https://github.com/user-attachments/assets/45d6729c-a1a9-4507-bde9-d4c4dcbda641" width="400"> |
+| **Central Square & Statue (Night)** | **The Inn** |
+| <img src="https://github.com/user-attachments/assets/f298825f-1c94-458b-b807-704901156f50"  width="400"> | <img  src="https://github.com/user-attachments/assets/21ad8eed-2c16-4b6f-bbc5-062279619a3a" width="400"> |
+| **Birdeye View Day** | **Birdeye View Night** |
+| <img src="https://github.com/user-attachments/assets/0c12a0fa-6c17-4fad-83ec-7ed6ef115bf8"  width="400"> | <img   src="https://github.com/user-attachments/assets/038c7c3d-0944-4e80-9349-15b343117805" width="400"> |
+| **Alchemist Day** | **Alchemist Night** |
+| <img src="https://github.com/user-attachments/assets/030fe39f-2b3b-4059-ad78-14b27bb63f06" width="400"> | <img src="https://github.com/user-attachments/assets/4791a251-5f63-4fac-9541-2a68933aca63" width="400"> |
+| **River** | **Editor View 1** |
+| <img  src="https://github.com/user-attachments/assets/fdc7996b-f62d-4db4-afcf-fcf0712907e8" width="400"> | <img src="https://github.com/user-attachments/assets/c49a5884-2406-40f5-88c0-329d1951c473"  width="400"> |
+| **Editor View 2** | **Editor View 3** |
+| <img  src="https://github.com/user-attachments/assets/34e03a60-f18d-4f15-b045-2a14983b56cd" width="400"> | <img  src="https://github.com/user-attachments/assets/7b021a5a-92d0-421b-a867-d6912e68c0bb"  width="400"> |
+| **Entrance East** | **Entrance West** |
+| <img  src="https://github.com/user-attachments/assets/fd2db3bd-d8f0-43f2-bf6a-9ffbb4dbf18c" width="400"> | <img src="https://github.com/user-attachments/assets/3f423953-1eb1-4705-a3b9-1219f5c323c5" width="400"> |
+| **Level Border West** | **Level Border East** |
+| <img  src="https://github.com/user-attachments/assets/7b62c311-5911-4f3b-ba50-2de6b193f8c7" width="400"> | <img src="https://github.com/user-attachments/assets/0383984b-0406-4f95-a12d-8af9f3cd9f71" width="400"> |
 
-![Central Square](Screenshots/central_square.png)
 
-### Riverside & Waterfall
 
-![Riverside](Screenshots/riverside.png)
+### Map
 
-### Environmental Transition
+![Map](https://github.com/user-attachments/assets/a6ad127d-8f1d-4a9b-8c39-e55cdcbf0272)
 
-![Western Outskirts](Screenshots/western_outskirts.png)
-
-### Top-Down Level Layout
-
-![Level Layout](Screenshots/level_layout.png)
+</details>
 
 ## Development Process
 
