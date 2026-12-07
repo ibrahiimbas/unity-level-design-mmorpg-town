@@ -49,15 +49,17 @@ A simple day and night toggle is also implemented to demonstrate how lighting co
 | R | Reset Elevated Camera |
 | F | Toggle Day / Night |
 
-## Technical Implementation & Optimization
+### Performance & Technical Requirements
 
-Performance and scene organization were considered throughout the development process.
+The level was developed with specific performance and scene organization requirements in mind, aiming to maintain stable performance on mid-range hardware.
 
-- **LOD Optimization:** Generated and implemented additional LOD levels for assets that did not include predefined LOD meshes, using Unity Mesh Simplifier.
-- **GPU Instancing:** Enabled GPU Instancing for compatible materials used by repeated objects, particularly vegetation.
-- **Occlusion Culling:** Implemented occlusion culling to reduce the rendering of objects hidden from the camera.
-- **Collider Optimization:** Used simple colliders, primarily Box Colliders, wherever possible to reduce unnecessary collision complexity.
-- **Scene Hierarchy:** Organized the scene into structured groups, including Terrain, Buildings, Props, Vegetation, Lighting, Markers, GameManager, and References.
+- **Performance Target:** A target of 60 FPS in the central town square on mid-range PCs, such as those equipped with a GTX 1060 or RX 580.
+- **LOD & GPU Instancing:** LOD Groups and GPU Instancing were utilized for repeated objects, particularly vegetation, to reduce rendering overhead.
+- **Occlusion Culling:** Implemented to prevent unnecessary rendering of objects hidden from the camera.
+- **Collider Optimization:** Simplified collision geometry was used wherever possible to reduce physics overhead.
+- **Scene Hierarchy:** The scene was organized into logical groups, including Terrain, Buildings, Props, Vegetation, Lighting, and Markers, ensuring a clean and maintainable project structure.
+
+Optimization was approached with the specified hardware and performance targets in mind, while balancing visual quality and scene complexity.
 
 The playable town occupies approximately 200 × 200 units within a 512 × 512 terrain, with a 1.8-meter reference capsule used to establish player scale.
 
@@ -93,34 +95,47 @@ Optimization remained an ongoing process throughout the project, with additional
 
 ## Assets & Credits
 
-This environment was created using third-party stylized and hand-painted assets.
+The project was developed within a tight one-week timeframe. To meet the deadline while focusing on level design, environment composition, and gameplay functionality, I used existing third-party assets rather than creating all models and textures from scratch.
 
-All original asset creators and sources are credited below.
+All assets are credited below, with links to their original sources and creators.
 
-- Medieval Stylized Little Town — AlefranDev
-- Stylized Textures — FreeStylized
-- Dwarf's Statue
-- ORC TOWER
-- Stylized Grass & Dirt — JulioVII
-- Stylized Material
-- Quaternius Stylized Nature MegaKit
-- Quaternius Ultimate Stylized Nature Pack
-- Modular Fantasy House — sharkie3D
-- WIP Cabana Horda (WoW) — Azulus
-- Low Poly Hand Painted Dungeon Arch — BitGem
-- Town Hall — Bradobrey
-- Notice Board Low-Poly — Viktor_
-- Stylized Fountain — Hermi Marske
-- Windmill Stylized — _Alexandr
-- Ancient Ruins — Maksim Batyrev
-- Portal — DJMaesen
-- Medieval Fantasy Signs — Logan S.
-- The Blacksmith's — Aartee
-- Fire-Branded Ogre — ribtibs
-- Potion Bottle Pack — Breana Wright
-- Norman Blacksmith Diorama — CalebCaliber
-- Fantasy Helmet Low Poly — badbanshee
-- Warehouse - Blacksmith's Workshop Assets — Kyan0s
+### Environment & Nature
+
+- [Medieval Stylized Little Town](https://alefrandev.itch.io/medieval-stylized-assets-littletown) — AlefranDev
+- [Stylized Textures](https://freestylized.com/all-textures/) — FreeStylized
+- [Stylized Grass & Dirt](https://juliovii.itch.io/ftpgrass-dirt) — JulioVII
+- [Stylized Material](https://www.materialmaker.org/material?id=615)
+- [Stylized Nature MegaKit](https://quaternius.com/packs/stylizednaturemegakit.html) — Quaternius
+- [Ultimate Stylized Nature Pack](https://quaternius.com/packs/ultimatestylizednature.html) — Quaternius
+- [Modular Fantasy House](https://sketchfab.com/3d-models/modular-fantasy-house-819edb312ab04e2881f0292065995543) — sharkie3D
+- [WIP Cabana Horda (WoW)](https://sketchfab.com/3d-models/wip-cabana-horda-wow-f15a200f59a54eb1b044f5134f63249c) — Azulus
+- [Ancient Ruins](https://sketchfab.com/3d-models/ancient-ruins-105c85f4668245208fe71cac4861cf8c) — Maksim Batyrev
+
+### Buildings & Structures
+
+- [Town Hall](https://sketchfab.com/3d-models/town-hall-3128ee34c658466ba00699959459eb2e) — Bradobrey
+- [ORC TOWER](https://www.cgtrader.com/free-3d-models/watercraft/other/orc-tower-f04856a8-1e4a-4910-b3e7-b8269f8540bd)
+- [Windmill Stylized](https://sketchfab.com/3d-models/windmill-stylized-a7780e3667954bbf97bb619cb8a3e272) — _Alexandr
+- [Low Poly Hand Painted Dungeon Arch](https://sketchfab.com/3d-models/low-poly-hand-painted-dungeon-arch-0040f94c8efd43639d8010874e4fefb6) — BitGem
+- [Norman Blacksmith Diorama](https://sketchfab.com/3d-models/norman-blacksmith-diorama-bddcf0df1fe340568caa39725905d39a) — CalebCaliber
+- [The Blacksmith's](https://sketchfab.com/3d-models/the-blacksmiths-d93444656b204ddd8270b9a9be0d99ec) — Aartee
+- [Warehouse - Blacksmith's Workshop Assets](https://sketchfab.com/3d-models/werehouse-blacksmiths-workshop-assets-eeb764ec7e0a4abbb30d78375119c4f1) — Kyan0s
+
+### Props & Decorations
+
+- [Dwarf's Statue](https://sketchfab.com/3d-models/dwarfs-statue-54bfc8e0989e4f3fad72ed380e7f36ed)
+- [Notice Board Low-Poly](https://sketchfab.com/3d-models/notice-board-low-poly-c7253f06bb8c49b0afcd60a509a8240c) — Viktor_
+- [Stylized Fountain](https://sketchfab.com/3d-models/stylized-fountain-3dex-tutorial-1b88af909c6d4862a268823d0b0f1eed) — Hermi Marske
+- [Portal](https://sketchfab.com/3d-models/portal-3279b8d99fe244059c40a66e8aa39590) — DJMaesen
+- [Medieval Fantasy Signs](https://sketchfab.com/3d-models/medieval-fantasy-signs-979b70aa0ea44afca59290210290c9ab) — Logan S.
+- [Fire-Branded Ogre](https://sketchfab.com/3d-models/fire-branded-ogre-39cbab6fbaf14ccc87444e06695a1a35) — ribtibs
+- [Potion Bottle Pack - Hand-Painted Props](https://sketchfab.com/3d-models/potion-bottle-pack-hand-painted-props-4eac61bd39354aed9a8b716dae7f25f7) — Breana Wright
+- [Fantasy Helmet Low Poly](https://sketchfab.com/3d-models/fantasy-helmet-low-poly-ecc1611f5087463995e20b36e58d4e01) — badbanshee
+
+### Tools
+
+- [Unity Mesh Simplifier](https://github.com/Whinarn/UnityMeshSimplifier) — Used for generating additional LOD levels for assets without predefined LOD meshes.
+
 
 ## Project Goals
 
