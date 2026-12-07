@@ -1,4 +1,6 @@
-# Stylized MMORPG Town | Unity Level Design
+# Stylized MMORPG Town Hub
+## Unity Level Design Project by İbrahim Emre Baş
+
 
 A stylized medieval fantasy town environment designed and developed in Unity, inspired by the visual language of World of Warcraft.
 
@@ -59,12 +61,17 @@ A simple day and night toggle is also implemented to demonstrate how lighting co
 
 ### Controls
 
-| Key | Action |
-| --- | --- |
-| C | Switch Camera Mode |
-| E / Q | Rotate Elevated Camera |
-| R | Reset Elevated Camera |
-| F | Toggle Day / Night |
+Built on top of Unity's **Starter Assets - Third Person Character Controller** for core movement, with custom-scripted camera and lighting features added to inspect the level's layout and sightlines:
+
+| Key / Input | Action |
+| :--- | :--- |
+| **W, A, S, D** | Move Character *(Starter Assets)* |
+| **Mouse** | Look / Orbit Camera *(Starter Assets)* |
+| **Shift / Space** | Sprint / Jump *(Starter Assets)* |
+| **C** | Switch Camera Mode (Third-Person ↔ Elevated Overview) *(Custom)* |
+| **E / Q** | Rotate Elevated Camera *(Custom)* |
+| **R** | Reset Elevated Camera *(Custom)* |
+| **F** | Toggle Day / Night Lighting *(Custom)* |
 
 ### Performance & Technical Requirements
 
@@ -83,7 +90,7 @@ The playable town occupies approximately 200 × 200 units within a 512 × 512 te
 ## Visual Showcase
 
 <details>
-<summary><b>🖼️ Click to expand full screenshot gallery (12 Images)</b></summary>
+<summary><b>🖼️ Click to expand full screenshot gallery (21 Images)</b></summary>
 <br>
 
 ### Screenshots
@@ -105,6 +112,11 @@ The playable town occupies approximately 200 × 200 units within a 512 × 512 te
 | <img  src="https://github.com/user-attachments/assets/fd2db3bd-d8f0-43f2-bf6a-9ffbb4dbf18c" width="400"> | <img src="https://github.com/user-attachments/assets/3f423953-1eb1-4705-a3b9-1219f5c323c5" width="400"> |
 | **Level Border West** | **Level Border East** |
 | <img  src="https://github.com/user-attachments/assets/7b62c311-5911-4f3b-ba50-2de6b193f8c7" width="400"> | <img src="https://github.com/user-attachments/assets/0383984b-0406-4f95-a12d-8af9f3cd9f71" width="400"> |
+| **West Path Day** | **West Path Night** |
+| <img  src="https://github.com/user-attachments/assets/beede491-aeb2-4e21-98ce-a0f25fa97ed6"  width="400"> | <img  src="https://github.com/user-attachments/assets/8bf51e6f-93f3-4106-a550-555e07aad26a" width="400"> |
+| **Border West Night** | **South View** |
+| <img src="https://github.com/user-attachments/assets/879b6d70-5370-486e-993d-abb74dc950d1"  width="400"> | <img  src="https://github.com/user-attachments/assets/3ee66096-d8dd-4f7b-a236-ad575d5041c2" width="400"> |
+
 
 
 
