@@ -22,6 +22,23 @@ Two main exits connect the settlement to outdoor hunting grounds through winding
 
 The eastern and western boundaries feature noticeable environmental and terrain variations. The western outskirts gradually transition into a reddish landscape with dead trees and more desolate vegetation, reinforcing the feeling that the town lies near the edge of a larger world.
 
+## Level Design Requirements & Implemented Features
+
+This town hub level was designed and built to fulfill specific gameplay, navigation, and spatial flow requirements for an MMORPG environment. Below is the breakdown of the core elements integrated into the level:
+
+| Element | Count | Design Goal & Implementation |
+| :--- | :---: | :--- |
+| **Central Square** | 1 | The heart of the town; a spacious open hub designed to comfortably accommodate **100+ players** without congestion. |
+| **Primary Landmark** | 1 | A **monumental statue** serving as a central focal point, visible from all corners of the town to ensure intuitive spatial orientation and wayfinding. |
+| **Teleport / Spawn Point** | 1 | The initial player entry point, positioned with clear **sightlines** overlooking the central square and primary service NPCs. |
+| **Service NPC Stations** | 6 | Dedicated, easily accessible hubs for core gameplay vendors: **Weapon Smith, Armorer, Alchemist (Potion Vendor), Storage/Bank, Blacksmith (Item Upgrade), and Quest Giver**. |
+| **The Inn / Tavern** | 1 | The sole enterable building in the town, featuring a functional interior layout complete with a bar counter and seating areas. |
+| **Town Exits** | 2 | Two distinct gates positioned at the **East and West** sides of the town, opening out toward surrounding hunting/combat zones. |
+| **River, Waterfall & Bridge** | 1 | A dynamic stream of water originates from a waterfall in the northern cliffs, flows past the town—bypassing the central square—like a river, and cascades down from the southern cliffs into the valley below; spanning this flow are two bridges, both fully accessible for crossing. |
+| **Alleyways / Side Streets** | Multiple | Interconnected backstreets that encourage exploration beyond the main square while maintaining smooth flow (zero dead-ends). |
+
+
+
 ## Player Flow & Layout
 
 The layout was designed to support intuitive navigation and convenient access to essential gameplay locations.
