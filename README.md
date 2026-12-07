@@ -1,4 +1,4 @@
-# Stylized MMORPG Town Hub
+# Stylized MMORPG Town
 ## Unity Level Design Project by İbrahim Emre Baş
 
 
