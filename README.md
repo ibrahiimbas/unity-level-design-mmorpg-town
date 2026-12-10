@@ -8,7 +8,7 @@ This project focuses on environmental storytelling, player flow, spatial layout,
 
 ## Project Overview
 
-- **Engine:** Unity 6
+- **Engine:** Unity
 - **Unity Version:** 6000.3.11f1
 - **Genre:** MMORPG / Fantasy
 - **Focus:** Level Design, Environment Design, Player Flow, Optimization
